@@ -1,21 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TaskFlow | Sprint board</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Source+Sans+3:wght@400;600&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
   <header class="app-header">
     <h1 class="app-name">TaskFlow</h1>
 
     <form class="task-form" aria-label="Add a task">
       <label class="visually-hidden" for="task-title">Task title</label>
-      <input class="field field-title" id="task-title" name="title" type="text" placeholder="What needs doing?" autocomplete="off">
+      <input class="field field-title" id="task-title" name="title" type="text" placeholder="What needs doing?"
+        autocomplete="off">
 
       <label class="visually-hidden" for="task-priority">Priority</label>
       <select class="field" id="task-priority" name="priority">
@@ -30,7 +35,7 @@
 
   <main class="board">
     <section class="column" aria-labelledby="todo-heading">
-      <h2 class="column-title" id="todo-heading">To Do <span class="task-count">(2)</span></h2>
+      <h2 class="column-title" id="todo-heading">To Do <span class="task-count">(3)</span></h2>
       <ul class="task-list">
         <li>
           <article class="task-card">
@@ -47,6 +52,15 @@
             <p class="task-meta">
               <span class="priority priority-medium">Medium</span>
               <span>Due <time datetime="2027-01-11">11 Jan</time></span>
+            </p>
+          </article>
+        </li>
+        <li>
+          <article class="task-card">
+            <h3 class="task-title">Add drag-and-drop between columns</h3>
+            <p class="task-meta">
+              <span class="priority priority-low">Low</span>
+              <span>Due <time datetime="2027-01-18">18 Jan</time></span>
             </p>
           </article>
         </li>
@@ -78,7 +92,7 @@
     </section>
 
     <section class="column" aria-labelledby="done-heading">
-      <h2 class="column-title" id="done-heading">Done <span class="task-count">(2)</span></h2>
+      <h2 class="column-title" id="done-heading">Done <span class="task-count">(1)</span></h2>
       <ul class="task-list">
         <li>
           <article class="task-card">
@@ -89,18 +103,10 @@
             </p>
           </article>
         </li>
-        <li>
-          <article class="task-card">
-            <h3 class="task-title">Choose colours and typefaces</h3>
-            <p class="task-meta">
-              <span class="priority priority-low">Low</span>
-              <span>Due <time datetime="2026-12-28">28 Dec</time></span>
-            </p>
-          </article>
-        </li>
       </ul>
     </section>
   </main>
   <script src="js/script.js" defer></script>
 </body>
+
 </html>

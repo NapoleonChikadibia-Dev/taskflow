@@ -1,4 +1,4 @@
-/* Design tokens */
+/* css variables */
 :root {
   --page: #eef1f6;
   --column: #e2e7f0;
@@ -8,6 +8,7 @@
   --accent: #2f4bd8;
   --accent-dark: #2339ad;
   --border: #c5cddd;
+  --border-color: #7b879f;
 
   --high-text: #b42318;
   --high-tint: #fee4e2;
@@ -93,7 +94,7 @@ p {
 
 .field {
   padding: 0 0.75rem;
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-color);
   background: var(--card);
   color: var(--ink);
   transition: border-color 0.15s;
@@ -141,7 +142,7 @@ p {
 
 .column {
   min-width: 0;
-  min-height: 24rem;
+  min-height: 10rem;
   padding: var(--space-2);
   border-radius: var(--radius-large);
   background: var(--column);
@@ -194,7 +195,7 @@ p {
   justify-content: space-between;
   gap: var(--space-1);
   color: var(--muted);
-  font-size: 0.875rem;
+  font-size: 0.9375rem;
 }
 
 /* Priority labels with signal bars */
