@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskFlow | Sprint board</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1 class="app-name">TaskFlow</h1>
+
+    <form class="task-form" aria-label="Add a task">
+      <label class="visually-hidden" for="task-title">Task title</label>
+      <input class="field field-title" id="task-title" name="title" type="text" placeholder="What needs doing?" autocomplete="off">
+
+      <label class="visually-hidden" for="task-priority">Priority</label>
+      <select class="field" id="task-priority" name="priority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+
+      <button class="button" type="submit">Add task</button>
+    </form>
+  </header>
+
+  <main class="board">
+    <section class="column" aria-labelledby="todo-heading">
+      <h2 class="column-title" id="todo-heading">To Do <span class="task-count">(2)</span></h2>
+      <ul class="task-list">
+        <li>
+          <article class="task-card">
+            <h3 class="task-title">Add new tasks from the form</h3>
+            <p class="task-meta">
+              <span class="priority priority-high">High</span>
+              <span>Due <time datetime="2027-01-04">4 Jan</time></span>
+            </p>
+          </article>
+        </li>
+        <li>
+          <article class="task-card">
+            <h3 class="task-title">Save the board in the browser</h3>
+            <p class="task-meta">
+              <span class="priority priority-medium">Medium</span>
+              <span>Due <time datetime="2027-01-11">11 Jan</time></span>
+            </p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section class="column" aria-labelledby="progress-heading">
+      <h2 class="column-title" id="progress-heading">In Progress <span class="task-count">(2)</span></h2>
+      <ul class="task-list">
+        <li>
+          <article class="task-card">
+            <h3 class="task-title">Check the layout on a small screen</h3>
+            <p class="task-meta">
+              <span class="priority priority-high">High</span>
+              <span>Due <time datetime="2026-12-30">30 Dec</time></span>
+            </p>
+          </article>
+        </li>
+        <li>
+          <article class="task-card">
+            <h3 class="task-title">Write the project README</h3>
+            <p class="task-meta">
+              <span class="priority priority-low">Low</span>
+              <span>Due <time datetime="2026-12-31">31 Dec</time></span>
+            </p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section class="column" aria-labelledby="done-heading">
+      <h2 class="column-title" id="done-heading">Done <span class="task-count">(2)</span></h2>
+      <ul class="task-list">
+        <li>
+          <article class="task-card">
+            <h3 class="task-title">Set up the project folder and Git</h3>
+            <p class="task-meta">
+              <span class="priority priority-medium">Medium</span>
+              <span>Due <time datetime="2026-12-28">28 Dec</time></span>
+            </p>
+          </article>
+        </li>
+        <li>
+          <article class="task-card">
+            <h3 class="task-title">Choose colours and typefaces</h3>
+            <p class="task-meta">
+              <span class="priority priority-low">Low</span>
+              <span>Due <time datetime="2026-12-28">28 Dec</time></span>
+            </p>
+          </article>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
